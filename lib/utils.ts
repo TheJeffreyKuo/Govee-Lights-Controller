@@ -19,12 +19,3 @@ export const formatColorRgb = (color: ColorRGB): string => {
   return `rgb(${color.r}, ${color.g}, ${color.b})`
 }
 
-export const createRgbColor = (r: number, g: number, b: number): ColorRGB => ({
-  r: clampValue(r, 0, 255),
-  g: clampValue(g, 0, 255),
-  b: clampValue(b, 0, 255),
-})
-
-export const isValidRgbValue = (value: number): boolean => {
-  return Number.isInteger(value) && value >= 0 && value <= 255
-}
