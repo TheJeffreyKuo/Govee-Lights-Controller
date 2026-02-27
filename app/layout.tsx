@@ -8,8 +8,7 @@ import "./globals.css"
 
 export const metadata: Metadata = {
   title: "Govee Light Controller",
-  description: "Control my Govee smart lights ",
-    generator: 'v0.app'
+  description: "Control my Govee smart lights",
 }
 
 export default function RootLayout({
