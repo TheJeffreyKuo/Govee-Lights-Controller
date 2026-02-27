@@ -12,10 +12,3 @@ export const COLOR_PRESETS = [
   { name: "White", r: 255, g: 255, b: 255 },
 ] as const
 
-export const DEFAULT_STATE = {
-  isOn: false,
-  brightness: 50,
-  color: { r: 255, g: 255, b: 255 },
-  colorTemperature: 4000,
-  isOnline: false,
-} as const
