@@ -165,7 +165,6 @@ export function useGoveeControl() {
     loading,
     error,
     rateLimitTimeLeft,
-    initialLoadComplete,
     controllerEnabled,
     fetchState,
     togglePower,

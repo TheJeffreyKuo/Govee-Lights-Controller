@@ -67,10 +67,6 @@ export function ColorPicker({ color, onChange, disabled }: ColorPickerProps) {
     }
   }
 
-  const handleRedChange = createSliderHandler("r")
-  const handleGreenChange = createSliderHandler("g")
-  const handleBlueChange = createSliderHandler("b")
-
   return (
     <Card className="p-6">
       <div className="space-y-4">

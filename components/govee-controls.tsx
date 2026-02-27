@@ -1,5 +1,4 @@
 "use client"
-import { useEffect } from "react"
 import { Card } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import { Switch } from "@/components/ui/switch"
@@ -31,10 +30,6 @@ export function GoveeControls() {
 
   const [localBrightness, setLocalBrightness] = useLocalStateSync(state.brightness)
   const [localColorTemperature, setLocalColorTemperature] = useLocalStateSync(state.colorTemperature)
-
-  useEffect(() => {
-    fetchState()
-  }, [fetchState])
 
   const canMakeRequest = rateLimitTimeLeft === 0
   const controlProps = {
