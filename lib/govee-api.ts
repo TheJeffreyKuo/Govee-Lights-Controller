@@ -1,22 +1,6 @@
 import { getConfig } from "../config"
 import { rateLimiter } from "./rate-limiter"
 
-export interface GoveeDevice {
-  device: string
-  model: string
-  deviceName: string
-  controllable: boolean
-  retrievable: boolean
-  supportCmds: string[]
-  properties: {
-    colorTem?: { range: { min: number; max: number } }
-    brightness?: { range: { min: number; max: number } }
-    color?: {
-      range: { r: { min: number; max: number }; g: { min: number; max: number }; b: { min: number; max: number } }
-    }
-  }
-}
-
 export interface GoveeState {
   device: string
   model: string
@@ -64,11 +48,6 @@ class GoveeAPI {
     }
 
     return response.json()
-  }
-
-  async getDevices(): Promise<GoveeDevice[]> {
-    const data = await this.makeRequest("/v1/devices")
-    return data.data?.devices || []
   }
 
   async getDeviceState(bypassRateLimit = false): Promise<GoveeState> {
